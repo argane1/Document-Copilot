@@ -58,7 +58,7 @@ Here is what you can accomplish with **Document Copilot**:
 
 ## 🎯 Keyboard Shortcuts
 
-*(Delete this section if the project does not use shortcuts)*
+
 
 Speed up your workflow with these keyboard shortcuts:
 
